@@ -48,9 +48,11 @@ warning: `extern` fn uses type `impl Future<Output = VeraisonResult>`, which is 
     = note: opaque types have no C equivalent
 ```
 
+which make sense because it's returning a future, which is something that likely needs some coordination between the two sides to be produced/consumed in any meaningful way.
+
 ## Executing
 
-When executing the example program, unsurprisingly, I get `SIGSEGV` exactly at the boundary that the compiler flagged as _"not FFI-safe"_:
+When executing the example program - surprise! - I get `SIGSEGV` exactly at the boundary that the compiler flagged as _"not FFI-safe"_:
 
 ```shell
 $ gdb -ex run ./challenge-response
