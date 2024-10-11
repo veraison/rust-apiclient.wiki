@@ -48,7 +48,7 @@ warning: `extern` fn uses type `impl Future<Output = VeraisonResult>`, which is 
     = note: opaque types have no C equivalent
 ```
 
-which make sense because it's returning a future, which is something that likely needs some coordination between the two sides to be produced/consumed in any meaningful way.
+which make sense because it's returning a future, which is something that likely needs some coordination between the two sides (Rust & C) to be produced/consumed in any meaningful way.  It's not that you can throw it over the fence and expect the other end to make sense of it automagically.
 
 ## Executing
 
