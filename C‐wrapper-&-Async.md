@@ -1,6 +1,6 @@
 ## Compiling
 
-I have modified `veraison_get_verification_api()` to make it `async`.
+As part of [PR#17](https://github.com/veraison/rust-apiclient/pull/17), I have modified `veraison_get_verification_api()` to make it `async`.
 
 When compiling, I get a bunch of _"not FFI-safe"_ warnings:
 
